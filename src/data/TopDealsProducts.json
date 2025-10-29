@@ -1,0 +1,42 @@
+  
+  [
+    {
+     "name":"Moto G96 5G",
+      "image":"assets/images/motoGphonne.webp",
+      "price" :"Just ₹14,999*"  }
+    , 
+    {
+     "name":"vivo T4 Pro 5G",
+      "image":"/assetsP/VivoT4.webp",
+      "price" :"From ₹25,499* "  } 
+      ,
+      {
+     "name":"Moto Edge 60 Pro 5G",
+      "image":"/assetsP/motoEdge60.webp",
+      "price" :"Just ₹24,999*"  } 
+      ,
+      {
+     "name":"Vivo T4 Lite 5G",
+      "image":"/assetsP/VivoT4Lite.webp",
+      "price" :"Just ₹8,999*"} ,
+      { 
+     "name":"Google Pixel 9",
+      "image":"/assetsP/GooglrPixel9.webp",
+      "price" :"Just ₹34,999*"  } 
+      ,
+       {  
+     "name":"Galaxy S24 FE 5G",
+      "image":"/assetsP/GalaxyS24Fe5g.webp",
+      "price" :"From ₹29,999*"  },
+       {
+     "name":"iPhone 16 Pro",
+      "image":"/assetsP/Iphone16Pro.webp",
+      "price" :"From ₹72,999*"  },
+       
+       { 
+     "name":"Galaxy F36 5G",
+      "image":"/assetsP/GalaxyS24Fe5g.webp",
+      "price" :"From ₹13,999*"  }    
+        
+  ]  
+       

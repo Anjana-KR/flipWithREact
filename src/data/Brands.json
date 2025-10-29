@@ -1,0 +1,50 @@
+
+[{
+    "name":"adidas",
+    "image":"BrandImages/Adidas.webp"
+},
+
+{
+     "name":"Boat",
+    "image":"BrandImages/Boat.webp"  
+}
+,
+{
+     "name":"Colgate",
+    "image":"BrandImages/Colgate.webp"  
+},
+{
+     "name":"Farmley",
+    "image":"BrandImages/Farmely.webp"  
+}
+ ,
+ {
+     "name":"Maybeline",
+    "image":"BrandImages/Maybeline.webp"  
+}
+,
+{
+     "name":"MIVI",
+    "image":"BrandImages/MIVI.webp"  
+},
+{ 
+     "name":"Realme",
+    "image":"BrandImages/Realme.webp"  
+}
+,
+{
+     "name":"Samsung",
+    "image":"BrandImages/SmsungWatch.webp"  
+}
+,
+{
+     "name":"Nivea",
+    "image":"BrandImages/Nivea.webp"  
+}
+, 
+{
+     "name":"Granier", 
+    "image":"BrandImages/Graneer.webp"  
+}
+
+]       

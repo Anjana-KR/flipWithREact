@@ -1,0 +1,13 @@
+[{
+    "name":"washingmachine",
+    "image":"/purpleADproducts/PDwashingMachine.webp"
+},
+{
+     "name":"refrigerator",
+    "image":"/purpleADproducts/PDrefrigerator.webp"
+},
+{
+     "name":"motorolaMobile",
+    "image":"/purpleADproducts/PDmotorola.webp"
+}
+] 
